@@ -57,6 +57,6 @@ http://www.r-project.org/
 
 質問は以下のメールアドレスまで。
 
-training15@nibb.ac.jp
+unix201602@nibb.ac.jp
 
 以上
