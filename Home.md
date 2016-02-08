@@ -25,7 +25,7 @@
 * [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2015a-rnaseq/raw/master/textbook/gitc201502_unix_mac.pdf)
 
 
-講義資料の著作権は基生研に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信准教授まで (shige@nibb.ac.jp) 
+講義資料の著作権は基生研に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山助教まで (uchiyama@nibb.ac.jp) 
 
 ### 練習問題・実戦演習
 
