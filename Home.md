@@ -31,26 +31,16 @@
 
 * [[exercises]]
 
-### Errata
-
-* Text p.133 上：
-```
-誤： head(arab2)
-正： head(dat)
-```
-
 ## Web links
 R
 * [R home] (http://cran.r-project.org/)
 * [R japanese Wiki] (http://www.okada.jp.org/RWiki/)
-* [Bioconductor] (http://www.bioconductor.org/)
-    * [edgeR] (http://www.bioconductor.org/packages/release/bioc/html/edgeR.html/)
+* [Try R（R自習サイト）] (http://tryr.codeschool.com/levels/1/challenges/3)
 
-NGS Informatics
+次世代シーケンサー解析コマンド
 * [samtools] (http://samtools.sourceforge.net/)
 * [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml/)
-* [cufflinks] (http://cole-trapnell-lab.github.io/cufflinks/)
-
+* [HTSeq] (http://www-huber.embl.de/users/anders/HTSeq/doc/count.html)
 
 ## 参考図書
 
