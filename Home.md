@@ -40,28 +40,17 @@
 ```
 
 ## Web links
-
-NGS Informatics
-* [samtools] (http://samtools.sourceforge.net/)
-* [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml/)
-* [RSEM] (http://deweylab.biostat.wisc.edu/rsem/)
-* [eXpress] (http://bio.math.berkeley.edu/eXpress/overview.html)
-* [tophat2] (https://ccb.jhu.edu/software/tophat/index.shtml)
-* [cufflinks] (http://cole-trapnell-lab.github.io/cufflinks/)
-* [bedtools] (http://code.google.com/p/bedtools/)
-* [IGV] (http://www.broadinstitute.org/software/igv/)
-* [JBrowse] (http://jbrowse.org/)
-
 R
 * [R home] (http://cran.r-project.org/)
 * [R japanese Wiki] (http://www.okada.jp.org/RWiki/)
 * [Bioconductor] (http://www.bioconductor.org/)
     * [edgeR] (http://www.bioconductor.org/packages/release/bioc/html/edgeR.html/)
 
-Programing
-* [BioRuby] (http://bioruby.open-bio.org/)
-* [BioPerl] (http://www.bioperl.org/wiki/Main_Page)
-* [BioPython] (http://biopython.org/wiki/Main_Page)
+NGS Informatics
+* [samtools] (http://samtools.sourceforge.net/)
+* [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml/)
+* [cufflinks] (http://cole-trapnell-lab.github.io/cufflinks/)
+
 
 ## 参考図書
 
