@@ -12,6 +12,9 @@
 
 * [[宿題|homework]] (updated Feb, 2016)
 
+## UNIX 環境の構築に関する資料
+* [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2015a-rnaseq/raw/master/textbook/gitc201502_unix_mac.pdf)
+* [Windows UNIX環境構築ガイド]
 
 ## 講義資料 & 演習課題
 
@@ -19,10 +22,6 @@
 
 * [講義テキスト（PDF完全版）](https://github.com/nibb-gitc/gitc2015a-rnaseq/raw/master/textbook/Textbook_Combined.pdf)
 * [練習問題集（PDF完全版）](https://github.com/nibb-gitc/gitc2015a-rnaseq/raw/master/textbook/Practice.pdf)
-
-以下の補足資料は環境を整える際に参考になるでしょう。
-
-* [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2015a-rnaseq/raw/master/textbook/gitc201502_unix_mac.pdf)
 
 
 講義資料の著作権は基生研に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山助教まで (uchiyama@nibb.ac.jp) 
