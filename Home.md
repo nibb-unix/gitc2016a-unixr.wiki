@@ -26,15 +26,14 @@
 
 講義資料の著作権は基生研に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山助教まで (uchiyama@nibb.ac.jp) 
 
-### 練習問題・実戦演習
-
-* [[exercises]]
-
 ## Web links
 R
 * [R home] (http://cran.r-project.org/)
+ - R本家サイト
 * [R japanese Wiki] (http://www.okada.jp.org/RWiki/)
-* [Try R（R自習サイト）] (http://tryr.codeschool.com/levels/1/challenges/3)
+ - R日本語Wiki
+* [Try R] (http://tryr.codeschool.com/levels/1/challenges/3)
+ - R自習サイト
 
 次世代シーケンサー解析コマンド
 * [samtools] (http://samtools.sourceforge.net/)
@@ -45,7 +44,14 @@ R
 
 自習による発展学習の参考に。
 
-coming soon
+* [bash クックブック] (https://www.oreilly.co.jp/books/9784873113760/)
+   - bash の実用テクニック
+* [入門UNIXシェルプログラミング] (http://www.sbcr.jp/products/4797321946.html)
+ - 高度なシェルスクリプト作成を目指す方に
+* [Rによる統計解析] (https://estore.ohmsha.co.jp/titles/978427406757P)
+ - インストールから実際の解析まで
+* [Rの基礎とプログラミング技法] (https://pub.maruzen.co.jp/book_magazine/book_data/search/9784621061312.html)
+ - Rプログラミングの基礎からパッケージ作成法まで
 
 ## FAQ
 
