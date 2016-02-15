@@ -6,7 +6,7 @@
 
 トレーニングコースでのほとんどの操作はUNIXのコマンドラインで行います。UNIXのコマンドラインに慣れていない受講生は、テキストの以下の部分に目を通し、基本的なコマンドは把握しておいて下さい。
 
-[UNIX入門（コーステキスト）] (https://github.com/nibb-gitc/gitc2015a-rnaseq/raw/master/textbook/201509_GITC_UNIX.pdf)
+https://github.com/nibb-gitc/gitc2015a-rnaseq/raw/master/textbook/201509_GITC_UNIX.pdf[UNIX入門（コーステキスト）] 
 
 . 上のテキストのp1-p8 に目を通す。
 
