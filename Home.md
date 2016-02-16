@@ -26,9 +26,12 @@ R
  - R自習サイト
 
 次世代シーケンサー解析コマンド
-* [samtools] (http://samtools.sourceforge.net/)
 * [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml/)
+ - ショートリードのリファレンスデータへのマッピング
+* [samtools] (http://samtools.sourceforge.net/)
+ - マッピング結果ファイルの処理
 * [HTSeq] (http://www-huber.embl.de/users/anders/HTSeq/doc/count.html)
+ - マッピング結果を領域ごとにカウント
 
 ## 参考図書
 
@@ -42,6 +45,8 @@ R
  - インストールから実際の解析まで
 * [Rの基礎とプログラミング技法] (https://pub.maruzen.co.jp/book_magazine/book_data/search/9784621061312.html)
  - Rプログラミングの基礎からパッケージ作成法まで
+* [次世代シークエンサーＤＲＹ解析教本] (https://gakken-mesh.jp/book/detail/9784780909203.html)
+ - Macを使った解析の基本、Mac購入から設定等の情報も
 
 ## FAQ
 
