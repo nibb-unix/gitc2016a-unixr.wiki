@@ -16,7 +16,7 @@ https://github.com/nibb-unix/gitc2016a-unixr/raw/master/documents/20160205_unix2
  
  - Macをお使いの場合は「アプリケーション - ユーティリティ - ターミナル」を使うこと。
 
- - Windowsをお使いの場合は [Windows UNIX環境構築ガイド]を参考のこと。
+ - Windowsをお使いの場合は https://github.com/nibb-unix/gitc2016a-unixr/raw/master/documents/unix_env_windows.pdf[Windows UNIX環境構築ガイド]を参考のこと。
 
 ```
 ls, cd, mkdir, pwd,
