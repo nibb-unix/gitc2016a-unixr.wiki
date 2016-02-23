@@ -14,7 +14,7 @@
 
 ## UNIX 環境の構築に関する資料
 * [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_osx.pdf)
-* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/raw/master/documents/unix_env_windows.pdf)
+* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_windows.pdf)
 
 ## Web links
 R
