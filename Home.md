@@ -14,7 +14,7 @@
 
 ## 講義資料
 
-カラー版PDF
+カラー版PDF（rawボタンでダウンロード）
 
 * [講義資料.pdf](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/2016unixr_text.pdf)
 
