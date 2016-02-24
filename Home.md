@@ -12,6 +12,12 @@
 
 * [[宿題|homework]] (updated Feb, 2016)
 
+## 講義資料
+
+カラー版PDF
+
+* [講義資料.pdf](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/2015unixr_text.pdf)
+
 ## UNIX 環境の構築に関する資料
 * [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_osx.pdf)
 * [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_windows.pdf)
