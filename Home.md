@@ -4,11 +4,7 @@
 
 「UNIXとRの基礎」
 
-[公式HP@基生研](http://www.nibb.ac.jp/training/unix201602/)
-
-[世界の山ちゃん東岡崎店](http://www.yamachan.co.jp/shop/shop_detail.php?name=okazaki)
-
-迷子の方は西出携帯  090-3504-0902
+[公式HP@基生研](http://www.nibb.ac.jp/training/unix201602/)p
 
 ## 宿題
 
