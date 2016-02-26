@@ -26,9 +26,11 @@ which ls
 ls コマンドにはパスが通っており、ls コマンドの実体は「/bin/ls」であるということがわかる
 
 ```
-which bowtie2  
-/Users/nibb/bin/bowtie2
+which samtools  
+/Users/nibb/bin/samtools
 ```
+
+samtools は /Users/nibb/bin にあり、パスも通っている
 
 ## R入門
 
