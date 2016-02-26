@@ -22,10 +22,12 @@
 * [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/4_TEXT_2016gitc.pdf)
 * [シェルスクリプト](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/5_SHELL_2016gitc.pdf)
 * [生物情報解析システムの使い方](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/6_BIAS_2016gitc.pdf)
+* [演習問題](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/exercise.pdf)
+* [解答・解説](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/answer.pdf)
 
 ## 講義に使用したデータ
 
-* [data.tax.gz](http://cs.nibb.ac.jp/cproom/training/201602/data.tar.gz)
+* [data.tar.gz](http://cs.nibb.ac.jp/cproom/training/201602/data.tar.gz)
 
 ## UNIX 環境の構築に関する資料
 
@@ -69,5 +71,12 @@ R
 ## よくある質問
 * [[FAQ|faq]]
 
-## その他
-* Tips集
+## 正誤表
+* 解答・解説　2ページ目　復習問題2：R入門　1(b) 　
+    * 誤　10.07379
+    * 正　11.44719
+* 解答・解説　3ページ目　4.
+    * 誤　expr <- cancer[,6:11]
+    * 正　expr <- cancer[,5:10]
+* 演習問題　4ページ目　復習問題4　シェルスクリプト
+    * ex5.sh ファイルは、上記のデータセット　data/5_script/cook 内に完成したものがあります。
