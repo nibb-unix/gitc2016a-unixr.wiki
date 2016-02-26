@@ -23,6 +23,10 @@
 * [シェルスクリプト](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/5_SHELL_2016gitc.pdf)
 * [生物情報解析システムの使い方](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/6_BIAS_2016gitc.pdf)
 
+## 講義に使用したデータ
+
+* [data.tax.gz](http://cs.nibb.ac.jp/training/201602/data.tar.gz)
+
 ## UNIX 環境の構築に関する資料
 
 PDF（rawボタンでダウンロード）
