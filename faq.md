@@ -17,5 +17,7 @@
 
 * which コマンドを使う  
 
-`which ls  
-   /bin/ls`
+```
+which ls   
+/bin/ls
+```
