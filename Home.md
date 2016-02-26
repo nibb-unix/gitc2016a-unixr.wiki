@@ -25,7 +25,7 @@
 
 ## 講義に使用したデータ
 
-* [data.tax.gz](http://cs.nibb.ac.jp/training/201602/data.tar.gz)
+* [data.tax.gz](http://cs.nibb.ac.jp/cproom/training/201602/data.tar.gz)
 
 ## UNIX 環境の構築に関する資料
 
