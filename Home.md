@@ -4,7 +4,7 @@
 
 「UNIXとRの基礎」
 
-[公式HP@基生研](http://www.nibb.ac.jp/training/unix201602/)p
+[公式HP@基生研](http://www.nibb.ac.jp/training/unix201602/)
 
 ## 宿題
 
