@@ -72,10 +72,20 @@ R
 * [[FAQ|faq]]
 
 ## 正誤表
-* 解答・解説　2ページ目　復習問題2：R入門　1(b) 　
+
+* 次世代シーケンサー用解析コマンド　テキスト　54ページ　samtools実習2
+    * 誤　samtools sort ecoli.bam ecoli_sorted
+    * 正　samtools sort ecoli.bam -o ecoli_sorted.bam
+* R入門　テキスト　68ページ　(参考) plotのオプション
+    * 誤　help(plot.default), plot(par)を参照する必要がある
+    * 正　help(plot.default), help(par)を参照する必要がある
+* R入門　テキスト　72ページ　データフレームの読込み(1)
+    * 誤　cancer <- read.table("lung_cancer.txt", sep="\t", header=T row.names=1)
+    * 正　cancer <- read.table("lung_cancer.txt", sep="\t", header=T, row.names=1)
+* 演習問題　解答・解説　2ページ目　復習問題2：R入門　1(b) 　
     * 誤　10.07379
     * 正　11.44719
-* 解答・解説　3ページ目　4.
+* 演習問題　解答・解説　3ページ目　4.
     * 誤　expr <- cancer[,6:11]
     * 正　expr <- cancer[,5:10]
 * 演習問題　4ページ目　復習問題4　シェルスクリプト
