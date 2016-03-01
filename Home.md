@@ -14,7 +14,7 @@
 
 ## 講義資料
 
-カラー版PDF（rawボタンでダウンロード）
+カラー版PDF（rawボタンでダウンロード）　下記の正誤表も参照ください。
 
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/1_UNIX_2016gitc.pdf)
 * [次世代シーケンサー用解析コマンド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/2_NGS_2016gitc.pdf)
