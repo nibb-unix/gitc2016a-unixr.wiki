@@ -46,7 +46,7 @@ R
  - R自習サイト
 
 次世代シーケンサー解析コマンド
-* [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml/)
+* [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
  - ショートリードのリファレンスデータへのマッピング
 * [samtools] (http://samtools.sourceforge.net/)
  - マッピング結果ファイルの処理
